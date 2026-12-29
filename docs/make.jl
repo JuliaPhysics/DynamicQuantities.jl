@@ -26,6 +26,7 @@ end
 
 # And then we create "/src/index.md":
 open(dirname(@__FILE__) * "/src/index.md", "w") do io
+    write(io, "```@meta\nEditURL = \"../../README.md\"\n```\n\n")
     write(io, readme)
     write(io, "\n")
     write(io, index_base)
