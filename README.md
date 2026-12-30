@@ -211,7 +211,7 @@ Similarly, you can just import each individual constant:
 julia> using DynamicQuantities.Constants: h
 ```
 
-For the full list, see the [docs](https://symbolicml.org/DynamicQuantities.jl/dev/constants/).
+For the full list, see the [docs](https://ai.damtp.cam.ac.uk/dynamicquantities/dev/constants/).
 
 
 ### Symbolic Units
